@@ -1,9 +1,9 @@
 # 1. Introdução
 ## 1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do site da disciplina de Projeto Integrador - Floriano-PI.
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do website da disciplina de Projeto Integrador.
 
 ## 1.2 Escopo
-Este documento tem como finalidade presentar o desenvolvimento do projeto de informar e apresentar a cidade através das informações divulgadas no site do Projeto-Cidades.
+Este documento tem como finalidade presentar o desenvolvimento do projeto de informar e apresentar a cidade através das informações divulgadas no website do Projeto-Cidades.
 
 O projeto busca criar um site informativo(e com curiosidades locais) sobre a cidade Floriano-PI, sendo que, deve possuir como característica fundamental a _________.
 
