@@ -1,5 +1,5 @@
-#Projeto [cidades.info](http://cidades.info/)
-O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
+# Projeto [cidades.info](http://cidades.info/)
+O Projeto é running example da disciplina de Projeto Integrador.
 
 # Equipe
 | Nome | Responsabilidade | E-mail | Github |
