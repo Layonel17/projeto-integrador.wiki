@@ -5,7 +5,7 @@ Este documento tem como objetivo definir e organizar as características sobre o
 ## 1.2 Escopo
 Este documento tem como finalidade presentar o desenvolvimento do projeto de informar e apresentar a cidade através das informações divulgadas no website do Projeto-Cidades.
 
-O projeto busca criar um site informativo(e com curiosidades locais) sobre a cidade Floriano-PI, sendo que, deve possuir como característica fundamental a _________.
+O projeto busca criar um site informativo(e com curiosidades locais) sobre a cidade Floriano-PI.
 
 O projeto, a ser implementado, deve manter os visitantes e moradores ​​informados.
 
