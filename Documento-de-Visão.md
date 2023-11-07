@@ -7,7 +7,7 @@ Este documento tem como finalidade presentar o desenvolvimento do projeto de inf
 
 O projeto busca criar um site informativo(e com curiosidades locais) sobre a cidade Floriano-PI.
 
-O projeto, a ser implementado, deve manter os visitantes e moradores ​​informados.
+O projeto a ser implementado, deve manter os visitantes e moradores ​​informados como também apresentar as principais informações.
 
 ## 1.3 Visão Geral do Projeto
 Este documento descreve os detalhes sobre as características do site do Projeto-Cidades a ser desenvolvido.
