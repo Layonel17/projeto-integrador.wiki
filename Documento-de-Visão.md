@@ -10,4 +10,4 @@ O projeto busca criar um site informativo(e com curiosidades locais) sobre a cid
 O projeto, a ser implementado, deve manter os visitantes e moradores ​​informados.
 
 ## 1.3 Visão Geral do Projeto
-Este documento descreve os detalhes sobre as características do site do Projeto-Cidades a ser desenvolvido. O documento é dividido da seguinte maneira: inicialmente é especificado qual o objetivo do desenvolvimento do projeto, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do site são apresentados.
+Este documento descreve os detalhes sobre as características do site do Projeto-Cidades a ser desenvolvido.
