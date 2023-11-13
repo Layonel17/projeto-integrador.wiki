@@ -5,5 +5,5 @@ O Projeto é running example da disciplina de Projeto Integrador.
 | Nome | Responsabilidade | E-mail | Github |
 | :---         |     :---:      |          :--- |          :--- |
 | Lairene  | 001 | caang.2022119isinf30@aluno.ifpi.edu.br      | @Layonel17     |
-| Heloiza  | 002 - Continuar prototipagem das telas no MarvelApp; corrigir links das telas do Marvel     | caang.2022119isinf18@aluno.ifpi.edu.br    | @babyflowes    |
-| Bernadete | 003 - Desenvolvimento da tela home; revisar o escopo      | caang.2022119isinf34@aluno.ifpi.edu.br     | @bernadetemariaa      |
+| Heloiza  | 002 | caang.2022119isinf18@aluno.ifpi.edu.br    | @babyflowes    |
+| Bernadete | 003 | caang.2022119isinf34@aluno.ifpi.edu.br     | @bernadetemariaa      |
