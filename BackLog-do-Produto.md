@@ -10,5 +10,5 @@
 | ------------- | ------------- | ------------- |
 | 001 |  Iniciar Wiki do projeto no GitHub; corrigir a visão geral do projeto | Concluída |
 | 002  | Continuar prototipagem das telas no MarvelApp; corrigir links das telas do Marvel | Concluída |
-| 003 |  | Andamento |
+| 003 |  Desenvolvimento da tela home; revisar o escopo | Andamento |
 
