@@ -9,6 +9,6 @@
 |  Id | Tarefa | Status |
 | ------------- | ------------- | ------------- |
 | 001 |  Iniciar Wiki do projeto no GitHub; corrigir a visão geral do projeto | Concluída |
-| 002  | Protótipo das telas: home,onde ficar?,oq comer? e onde ficar?  | Concluída |
-| 003 | Desenvolvimento da tela home | Andamento |
+| 002  | Continuar prototipagem das telas no MarvelApp; corrigir links das telas do Marvel | Concluída |
+| 003 |  | Andamento |
 
