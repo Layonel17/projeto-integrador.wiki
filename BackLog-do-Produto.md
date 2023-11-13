@@ -6,7 +6,9 @@
 |O que fazer?|https://marvelapp.com/prototype/79i7gj5/screen/92970347|
 
 # Tarefas
-|   | Second Header | Second Header |
+|  Id | Tarefa | Status |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Second Header |
-| Content Cell  | Content Cell  | Second Header |
+| 001 | Wiki do projeto e corrigir a visão geral do projeto | Concluída |
+| 002  | Protótipo das telas:home,onde ficar?,oq comer? e onde ficar?  | Concluída |
+| 003 | Desenvolvimento da tela home |  |
+
